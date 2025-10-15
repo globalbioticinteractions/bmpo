@@ -1,0 +1,77 @@
+variable_name,variable_description,type,unit,category,data_source
+ActivityCrepuscular,Foraging activity at twilight.,binary,"0: no, 1: yes",host trait,Wilman et al. 2014 (EltonTraits database). See manuscript for complete reference.
+ActivityDiurnal,Foraging activity at day.,binary,"0: no, 1: yes",host trait,Wilman et al. 2014 (EltonTraits database). See manuscript for complete reference.
+ActivityNocturnal,Foraging activity at night.,binary,"0: no, 1: yes",host trait,Wilman et al. 2014 (EltonTraits database). See manuscript for complete reference.
+Biome,Association record biome.,character,NA,occurrence,ReferenceUsedParasite
+BlackFlies,Parasite transmited by blackflies.,binary,"0: no, 1: yes",parasite trait,"Bhunia 2008, Ministerio da Saude 2010, Weissenbock et al. 2010, Cleton et al. 2012, Loh et al. 2015, Berman 2019, CDC website, UK Government website. See manuscript for complete reference."
+BodyMass,Value derived from the mass (weight) in grams.,numeric,gram,host trait,Reference from BodyMassOriginalDatabase. BodyMass.Source.
+BodyMass.Source,Literature source used in BodyMassOriginalDatabase.,character,NA,data source,Reference from BodyMassOriginalDatabase
+BodyMassOriginalDatabase,Database where data was extracted.,character,NA,data source,"Hayssen et al. 1993, Agrellos et al. 2012, Wilman et al. 2014 (EltonTraits database), Moratelli, R., Dias, D. 2015, Faurby et al. 2018 (PHYLACINE database), Goncalvez et al. 2018 (Atlantic Mammal Traits), Voss et al. 2018, Voss et al. 2019, Don et al. 2019. See manuscript for complete reference."
+CoordinatePrecision,"Coordinate informed by the author, municipality or state centroid.",character,NA,occurrence,This Work
+decimalLat,Association record geographic coordinates (latitude).,numeric,decimal degree,occurrence,ReferenceUsedParasite
+decimalLong,Association record geographic coordinates (longitude).,numeric,decimal degree,occurrence,ReferenceUsedParasite
+DiagnosticMethodParasite,Method used for parasite diagnostic reported by the article.,character,NA,diagnostic method parasite,ReferenceUsedParasite
+Diet.Fruit,"Percent use of: Fruit, drupes.",integer,estimated % use (categories sum to 100% total),host trait,Wilman et al. 2014 (EltonTraits database). See manuscript for complete reference.
+Diet.Inv,"Percent use of: Invertebrates-general, aquatic invertebrates, shrimp, krill, squid, crustacaeans, molluscs, cephalapod, polychaetes, gastropods, orthoptera, terrestrial Invertebrates, ground insects, insect larvae, worms, orthopterans, flying insects.",integer,estimated % use (categories sum to 100% total),host trait,Wilman et al. 2014 (EltonTraits database). See manuscript for complete reference.
+Diet.Nect,"Percent use of: Nectar, pollen, plant exudates, gums.",integer,estimated % use (categories sum to 100% total),host trait,Wilman et al. 2014 (EltonTraits database). See manuscript for complete reference.
+Diet.PlantO,"Percent use of: Other plant material, Grass, ground vegetation, seedlings, weeds, lichen, moss, small plants, reeds, cultivated crops, forbs, vegetables, fungi, roots, tubers, legumes, bulbs, leaves, above ground vegetation, twigs, bark, shrubs, herbs, shoots, aquatic vegetation, aquatic plants.",integer,estimated % use (categories sum to 100% total),host trait,Wilman et al. 2014 (EltonTraits database). See manuscript for complete reference.
+Diet.Scav,"Percent use of: Scavenge, garbage, offal, carcasses, trawlers, carrrion.",integer,estimated % use (categories sum to 100% total),host trait,Wilman et al. 2014 (EltonTraits database). See manuscript for complete reference.
+Diet.Seed,"Percent use of: Seed, maize, nuts, spores, wheat, grains.",integer,estimated % use (categories sum to 100% total),host trait,Wilman et al. 2014 (EltonTraits database). See manuscript for complete reference.
+Diet.Vect,"Percent use of: Reptiles, snakes, amphibians, salamanders.",integer,estimated % use (categories sum to 100% total),host trait,Wilman et al. 2014 (EltonTraits database). See manuscript for complete reference.
+Diet.Vend,"Percent use of: Mammals, Birds.",integer,estimated % use (categories sum to 100% total),host trait,Wilman et al. 2014 (EltonTraits database). See manuscript for complete reference.
+Diet.Vfish,Percent use of: Fish.,integer,estimated % use (categories sum to 100% total),host trait,Wilman et al. 2014 (EltonTraits database). See manuscript for complete reference.
+Diet.Vunk,Percent use of: Vertebrates general or unknown.,integer,estimated % use (categories sum to 100% total),host trait,Wilman et al. 2014 (EltonTraits database). See manuscript for complete reference.
+Direct,Person-to-person or animal-to-person parasite transmission.,binary,"0: no, 1: yes",parasite trait,"Bhunia 2008, Ministerio da Saude 2010, Weissenbock et al. 2010, Cleton et al. 2012, Loh et al. 2015, Berman 2019, CDC website, UK Government website. See manuscript for complete reference."
+Disease,Name of disease caused by the parasite.,character,NA,human disease,"Bhunia 2008, Ministerio da Saude 2010, Weissenbock et al. 2010, Cleton et al. 2012, Loh et al. 2015, Berman 2019, CDC website, UK Government website. See manuscript for complete reference."
+Doi_or_PMID,Digital Object Identifier System or PubMed Unique Identifier.,character,NA,data source,ReferenceUsedParasite
+Domesticated_or_Wild,Mammal domesticated or wild.,character,NA,taxonomy,IBAMA_Portaria_n93_1998
+Fleas,Parasite transmited by fleas.,binary,"0: no, 1: yes",parasite trait,"Bhunia 2008, Ministerio da Saude 2010, Weissenbock et al. 2010, Cleton et al. 2012, Loh et al. 2015, Berman 2019, CDC website, UK Government website. See manuscript for complete reference."
+ForStrat,Foraging stratum categories. Source for all: Nowak (1999).,character,NA,host trait,Wilman et al. 2014 (EltonTraits database). See manuscript for complete reference.
+HostCommonName_CatalogueOfLife,Host common name.,character,NA,taxonomy,Catalogue Of Life
+HostFamily,Host family taxonomic classification according to Sociedade Brasileira de Mastozoologia (SBMz) and Catalogue Of Life (when a species was absent in the SBMz list).,character,NA,taxonomy,Catalogue Of Life and Sociedade Brasileira de Mastozoologia (SBMz)
+HostGenus,Host genus taxonomic classification according to Sociedade Brasileira de Mastozoologia (SBMz) and Catalogue Of Life (when a species was absent in the SBMz list).,character,NA,taxonomy,Catalogue Of Life and Sociedade Brasileira de Mastozoologia (SBMz)
+HostGroup,"Body mass: < 2000g is Small mammal, > 2000g is Large mammal. Bats are Bat.",character,NA,host trait,This Work
+HostMach_COL_SiBBr,Host species taxonomic classification according to Catalogue Of Life and Sistema de Informacao sobre a Biodiversidade Brasileira (SiBBr).,character,NA,taxonomy,Catalogue Of Life and Sistema de Informacao sobre a Biodiversidade Brasileira (SiBBr)
+HostOrder,Host order taxonomic classification.,character,NA,taxonomy,Catalogue Of Life and Sistema de Informacao sobre a Biodiversidade Brasileira (SiBBr)
+HostReportedName,Host's name reported by the article.,character,NA,taxonomy,ReferenceUsedParasite
+HostSpecies_SBMz,Host species taxonomic classification according to Sociedade Brasileira de Mastozoologia (SBMz).,character,NA,taxonomy,Sociedade Brasileira de Mastozoologia (SBMz)
+Indirect,Parasite transmited through surfaces contaminated.,binary,"0: no, 1: yes",parasite trait,"Bhunia 2008, Ministerio da Saude 2010, Weissenbock et al. 2010, Cleton et al. 2012, Loh et al. 2015, Berman 2019, CDC website, UK Government website. See manuscript for complete reference."
+IUCN.Status,"Global conservation status of biological species presented in IUCN Red List of Threatened Species. CR = critically endangered, DD = Deficient Data, EN = endangered, EX = presumable extinct, LC = least concern, NT = near threatened, VU = vulnerable.",character,NA,host trait,The IUCN Red List of Threatened Species
+IUCNYearAssessed,Year of species IUCN status assessesd.,integer,year,data source,The IUCN Red List of Threatened Species
+Kissing bug,Parasite transmited by a kissing bug.,binary,"0: no, 1: yes",parasite trait,"Bhunia 2008, Ministerio da Saude 2010, Weissenbock et al. 2010, Cleton et al. 2012, Loh et al. 2015, Berman 2019, CDC website, UK Government website. See manuscript for complete reference."
+LattesCV_FirstAuthor,If the first author have a virtual curriculum on the Brazilian platform Lattes.,character,"not found, yes",data source,Lattes Platform 
+LattesCV_LastAuthor,If the last author have a virtual curriculum on the Brazilian platform Lattes.,character,"not found, yes",data source,Lattes Platform 
+LitterSize,Number of offspring born per litter.,numeric,NA,host trait,Reference used in LitterSource.
+LitterSource,Reference used in litter size and litter per year.,character,NA,data source,"Teixeira et al. 2005, Reis et al. 2011, Jones et al. 2009,  Hice et al. 2012, Patton et al. 2015, Silva et al. 2015, Wilson et al. 2001-2019, Tacutu et al. 2018, Cooke et al. 2019, Myers et al. 2022. See manuscript for complete reference."
+LittersPerYear,Number of offspring born per year.,numeric,NA,host trait,Reference used in LitterSource.
+Locality,Association record locality.,character,NA,occurrence,ReferenceUsedParasite
+Locomotor.Paglia,Form of locomotion.,character,NA,host trait,Paglia et al. 2012. See manuscript for complete reference.
+Mosquito,Parasite transmited by mosquito.,binary,"0: no, 1: yes",parasite trait,"Bhunia 2008, Ministerio da Saude 2010, Weissenbock et al. 2010, Cleton et al. 2012, Loh et al. 2015, Berman 2019, CDC website, UK Government website. See manuscript for complete reference."
+Municipality,Association record municipality.,character,NA,occurrence,ReferenceUsedParasite
+MunicipalityCode,Association record municipality code according to the IBGE classification.,integer,NA,occurrence,IBGE website
+NCBITaxID,Number of identification of a taxon in NCBI database.,integer,NA,taxonomy,NCBI taxonomy
+OriginalDatabaseAssociation,Database where data was extracted.,character,NA,data source,"EID2, GMPD2, LNHM, This Work"
+OriginalDatabaseZoo,Reference used to retrieve zoonotic agents names.,character,NA,data source,"Taylor et al. 2001, Jones et al. 2008, Olival et al. 2017, Johnson et al. 2020. See manuscript for complete reference."
+OriginalDatabaseZooDoi,Doi of the reference used to retrieve zoonotic agents names.,character,NA,data source,"Taylor et al. 2001, Jones et al. 2008, Olival et al. 2017, Johnson et al. 2020. See manuscript for complete reference."
+ParasiteCurrentName,Parasite species taxonomic classification.,character,NA,taxonomy,NCBI taxonomy or Sistema de Informacao sobre a Biodiversidade Brasileira (Sibbr)
+ParasiteReportedName,Parasite's name reported by the article.,character,NA,taxonomy,ReferenceUsedParasite
+ParClass,Parasite class taxonomic classification.,character,NA,taxonomy,NCBI taxonomy or Sistema de Informacao sobre a Biodiversidade Brasileira (Sibbr)
+ParFamily,Parasite family taxonomic classification.,character,NA,taxonomy,NCBI taxonomy or Sistema de Informacao sobre a Biodiversidade Brasileira (Sibbr)
+ParGenus,Parasite genus taxonomic classification.,character,NA,taxonomy,NCBI taxonomy or Sistema de Informacao sobre a Biodiversidade Brasileira (Sibbr)
+ParGroup,"Parasite classified as Bacteria, DNA Virus, RNA virus, Helminth, Protozoa, Fungus and Arthropod.",character,NA,taxonomy,NCBI taxonomy or Sistema de Informacao sobre a Biodiversidade Brasileira (Sibbr)
+ParOrder,Parasite order taxonomic classification.,character,NA,taxonomy,NCBI taxonomy or Sistema de Informacao sobre a Biodiversidade Brasileira (Sibbr)
+ParPhylum,Parasite phylum taxonomic classification.,character,NA,taxonomy,NCBI taxonomy or Sistema de Informacao sobre a Biodiversidade Brasileira (Sibbr)
+ParSpecies,Parasite species taxonomic classification.,character,NA,taxonomy,NCBI taxonomy or Sistema de Informacao sobre a Biodiversidade Brasileira (Sibbr)
+ParStatus,Parasite taxonomic rank.,character,NA,taxonomy,NCBI taxonomy or Sistema de Informacao sobre a Biodiversidade Brasileira (Sibbr)
+PubDate,Year of publication of the article.,integer,year,data source,ReferenceUsedParasite
+PubTitle,Article title used to extract parasite-host association record.,character,NA,data source,ReferenceUsedParasite
+ReferenceUsedParasite,Literature source used to extract parasite-host association record.,character,NA,data source,ReferenceUsedParasite
+Region,Association record region.,character,NA,occurrence,IBGE website
+Sandflies,Parasite transmited by sandflies.,binary,"0: no, 1: yes",parasite trait,"Bhunia 2008, Ministerio da Saude 2010, Weissenbock et al. 2010, Cleton et al. 2012, Loh et al. 2015, Berman 2019, CDC website, UK Government website. See manuscript for complete reference."
+State,Association record state.,character,NA,occurrence,ReferenceUsedParasite
+StateCode,Association record state code according to the IBGE classification.,integer,NA,occurrence,IBGE website
+Tick,Parasite transmited by a tick.,binary,"0: no, 1: yes",parasite trait,"Bhunia 2008, Ministerio da Saude 2010, Weissenbock et al. 2010, Cleton et al. 2012, Loh et al. 2015, Berman 2019, CDC website, UK Government website. See manuscript for complete reference."
+Trophic,Parasite transmited via food and water-borne.,binary,"0: no, 1: yes",parasite trait,"Bhunia 2008, Ministerio da Saude 2010, Weissenbock et al. 2010, Cleton et al. 2012, Loh et al. 2015, Berman 2019, CDC website, UK Government website. See manuscript for complete reference."
+Vector,Parasite transmited by a vector (arthropod).,binary,"0: no, 1: yes",parasite trait,"Bhunia 2008, Ministerio da Saude 2010, Weissenbock et al. 2010, Cleton et al. 2012, Loh et al. 2015, Berman 2019, CDC website, UK Government website. See manuscript for complete reference."
+ZoonoticAgents,Zoonotic agent name. Parasite transmited via non-human to human.,character,NA,taxonomy,"Taylor et al. 2001, Jones et al. 2008, Olival et al. 2017, Johnson et al. 2020, CDC website. See manuscript for complete reference."
+ZoonoticStatus,If parasite is zoonotic or not.,binary,"0: no, 1: yes",parasite trait,"Taylor et al. 2001, Jones et al. 2008, Olival et al. 2017, Johnson et al. 2020, CDC website. See manuscript for complete reference."

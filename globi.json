@@ -1,0 +1,309 @@
+{
+  "@context" : [ "http://www.w3.org/ns/csvw", {
+    "@language" : "en"
+  } ],
+  "rdfs:comment" : [ "inspired by https://www.w3.org/TR/2015/REC-tabular-data-model-20151217/" ],
+  "tables" : [ {
+    "@context" : [ "http://www.w3.org/ns/csvw", {
+      "@language" : "en"
+    } ],
+    "rdfs:comment" : [ "inspired by https://www.w3.org/TR/2015/REC-tabular-data-model-20151217/" ],
+    "url" : "data06_BMPO_Data.csv",
+    "dcterms:bibliographicCitation" : "Cruz, G.L.T., Winck, G.R., D’Andrea, P.S. et al. Integrating databases for spatial analysis of parasite-host associations and the novel Brazilian dataset. Sci Data 10, 757 (2023). https://doi.org/10.1038/s41597-023-02636-8",
+    "delimiter" : ",",
+    "interactionTypeName": "hasParasite",
+    "interactionTypeId": "http://purl.obolibrary.org/obo/RO_0002444",
+    "headerRowCount" : 1,
+    "null" : [ "", "not_found" ],
+    "tableSchema" : {
+      "columns" : [ {
+        "name" : "Domesticated_or_Wild",
+        "titles" : "Domesticated_or_Wild",
+        "datatype" : "string"
+      }, {
+        "name" : "sourceTaxonOrderName",
+        "titles" : "HostOrder",
+        "datatype" : "string"
+      }, {
+        "name" : "sourceTaxonFamilyName",
+        "titles" : "HostFamily",
+        "datatype" : "string"
+      }, {
+        "name" : "sourceTaxonGenusName",
+        "titles" : "HostGenus",
+        "datatype" : "string"
+      }, {
+        "name" : "sourceTaxonSpeciesName",
+        "titles" : "HostSpecies_SBMz",
+        "datatype" : "string"
+      }, {
+        "name" : "HostMach_COL_SiBBr",
+        "titles" : "HostMach_COL_SiBBr",
+        "datatype" : "string"
+      }, {
+        "name" : "HostReportedName",
+        "titles" : "HostReportedName",
+        "datatype" : "string"
+      }, {
+        "name" : "sourceTaxonCommonName",
+        "titles" : "HostCommonName_CatalogueOfLife",
+        "datatype" : "string"
+      }, {
+        "name" : "HostGroup",
+        "titles" : "HostGroup",
+        "datatype" : "string"
+      }, {
+        "name" : "BodyMass.g",
+        "titles" : "BodyMass.g",
+        "datatype" : "string"
+      }, {
+        "name" : "BodyMass.Source",
+        "titles" : "BodyMass.Source",
+        "datatype" : "string"
+      }, {
+        "name" : "BodyMassOriginalDatabase",
+        "titles" : "BodyMassOriginalDatabase",
+        "datatype" : "string"
+      }, {
+        "name" : "Locomotor.Paglia",
+        "titles" : "Locomotor.Paglia",
+        "datatype" : "string"
+      }, {
+        "name" : "ForStrat",
+        "titles" : "ForStrat",
+        "datatype" : "string"
+      }, {
+        "name" : "ActivityNocturnal",
+        "titles" : "ActivityNocturnal",
+        "datatype" : "string"
+      }, {
+        "name" : "ActivityCrepuscular",
+        "titles" : "ActivityCrepuscular",
+        "datatype" : "string"
+      }, {
+        "name" : "ActivityDiurnal",
+        "titles" : "ActivityDiurnal",
+        "datatype" : "string"
+      }, {
+        "name" : "Diet.Inv",
+        "titles" : "Diet.Inv",
+        "datatype" : "string"
+      }, {
+        "name" : "Diet.Vend",
+        "titles" : "Diet.Vend",
+        "datatype" : "string"
+      }, {
+        "name" : "Diet.Vect",
+        "titles" : "Diet.Vect",
+        "datatype" : "string"
+      }, {
+        "name" : "Diet.Vfish",
+        "titles" : "Diet.Vfish",
+        "datatype" : "string"
+      }, {
+        "name" : "Diet.Vunk",
+        "titles" : "Diet.Vunk",
+        "datatype" : "string"
+      }, {
+        "name" : "Diet.Scav",
+        "titles" : "Diet.Scav",
+        "datatype" : "string"
+      }, {
+        "name" : "Diet.Fruit",
+        "titles" : "Diet.Fruit",
+        "datatype" : "string"
+      }, {
+        "name" : "Diet.Nect",
+        "titles" : "Diet.Nect",
+        "datatype" : "string"
+      }, {
+        "name" : "Diet.Seed",
+        "titles" : "Diet.Seed",
+        "datatype" : "string"
+      }, {
+        "name" : "Diet.PlantO",
+        "titles" : "Diet.PlantO",
+        "datatype" : "string"
+      }, {
+        "name" : "LitterSize",
+        "titles" : "LitterSize",
+        "datatype" : "string"
+      }, {
+        "name" : "LittersPerYear",
+        "titles" : "LittersPerYear",
+        "datatype" : "string"
+      }, {
+        "name" : "LitterSource",
+        "titles" : "LitterSource",
+        "datatype" : "string"
+      }, {
+        "name" : "IUCN.Status",
+        "titles" : "IUCN.Status",
+        "datatype" : "string"
+      }, {
+        "name" : "IUCNYearAssessed",
+        "titles" : "IUCNYearAssessed",
+        "datatype" : "string"
+      }, {
+        "name" : "ParGroup",
+        "titles" : "ParGroup",
+        "datatype" : "string"
+      }, {
+        "name" : "targetTaxonPhylumName",
+        "titles" : "ParPhylum",
+        "datatype" : "string"
+      }, {
+        "name" : "targetTaxonClassName",
+        "titles" : "ParClass",
+        "datatype" : "string"
+      }, {
+        "name" : "targetTaxonOrderName",
+        "titles" : "ParOrder",
+        "datatype" : "string"
+      }, {
+        "name" : "targetTaxonFamilyName",
+        "titles" : "ParFamily",
+        "datatype" : "string"
+      }, {
+        "name" : "targetTaxonGenusName",
+        "titles" : "ParGenus",
+        "datatype" : "string"
+      }, {
+        "name" : "targetTaxonSpeciesName",
+        "titles" : "ParSpecies",
+        "datatype" : "string"
+      }, {
+        "name" : "ParasiteReportedName",
+        "titles" : "ParasiteReportedName",
+        "datatype" : "string"
+      }, {
+        "name" : "targetTaxonName",
+        "titles" : "ParasiteCurrentName",
+        "datatype" : "string"
+      }, {
+        "name" : "ParStatus",
+        "titles" : "ParStatus",
+        "datatype" : "string"
+      }, {
+        "name" : "targetTaxonId",
+        "titles" : "NCBITaxID",
+        "datatype" : {
+           "base": "string",
+           "valueUrl": "NCBI:txid{targetTaxonId}"
+        }
+      }, {
+        "name" : "ZoonoticStatus",
+        "titles" : "ZoonoticStatus",
+        "datatype" : "string"
+      }, {
+        "name" : "Disease",
+        "titles" : "Disease",
+        "datatype" : "string"
+      }, {
+        "name" : "Direct",
+        "titles" : "Direct",
+        "datatype" : "string"
+      }, {
+        "name" : "Indirect",
+        "titles" : "Indirect",
+        "datatype" : "string"
+      }, {
+        "name" : "Trophic",
+        "titles" : "Trophic",
+        "datatype" : "string"
+      }, {
+        "name" : "Vector",
+        "titles" : "Vector",
+        "datatype" : "string"
+      }, {
+        "name" : "Kissing_bug",
+        "titles" : "Kissing_bug",
+        "datatype" : "string"
+      }, {
+        "name" : "Tick",
+        "titles" : "Tick",
+        "datatype" : "string"
+      }, {
+        "name" : "Mosquito",
+        "titles" : "Mosquito",
+        "datatype" : "string"
+      }, {
+        "name" : "Sandflies",
+        "titles" : "Sandflies",
+        "datatype" : "string"
+      }, {
+        "name" : "BlackFlies",
+        "titles" : "BlackFlies",
+        "datatype" : "string"
+      }, {
+        "name" : "Fleas",
+        "titles" : "Fleas",
+        "datatype" : "string"
+      }, {
+        "name" : "DiagnosticMethodParasite",
+        "titles" : "DiagnosticMethodParasite",
+        "datatype" : "string"
+      }, {
+        "name" : "decimalLatitude",
+        "titles" : "decimalLat",
+        "datatype" : "string"
+      }, {
+        "name" : "decimalLongitude",
+        "titles" : "decimalLong",
+        "datatype" : "string"
+      }, {
+        "name" : "CoordinatePrecision",
+        "titles" : "CoordinatePrecision",
+        "datatype" : "string"
+      }, {
+        "name" : "localityName",
+        "titles" : "Locality",
+        "datatype" : "string"
+      }, {
+        "name" : "Municipality",
+        "titles" : "Municipality",
+        "datatype" : "string"
+      }, {
+        "name" : "MunicipalityCode",
+        "titles" : "MunicipalityCode",
+        "datatype" : "string"
+      }, {
+        "name" : "State",
+        "titles" : "State",
+        "datatype" : "string"
+      }, {
+        "name" : "StateCode",
+        "titles" : "StateCode",
+        "datatype" : "string"
+      }, {
+        "name" : "Region",
+        "titles" : "Region",
+        "datatype" : "string"
+      }, {
+        "name" : "Biome",
+        "titles" : "Biome",
+        "datatype" : "string"
+      }, {
+        "name" : "author",
+        "titles" : "ReferenceUsedParasite",
+        "datatype" : "string"
+      }, {
+        "name" : "year",
+        "titles" : "PubDate",
+        "datatype" : "string"
+      }, {
+        "name" : "title",
+        "titles" : "PubTitle",
+        "datatype" : "string"
+      }, {
+        "name" : "referenceDoi",
+        "titles" : "Doi_or_PMID",
+        "datatype" : "string"
+      }, {
+        "name" : "OriginalDatabaseAssociation",
+        "titles" : "OriginalDatabaseAssociation",
+        "datatype" : "string"
+      } ]
+    }
+  } ]
+}

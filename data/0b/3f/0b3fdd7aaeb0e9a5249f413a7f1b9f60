@@ -1,0 +1,20 @@
+<https://preston.guoda.bio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#SoftwareAgent> <urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> .
+<https://preston.guoda.bio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Agent> <urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> .
+<https://preston.guoda.bio> <http://purl.org/dc/terms/description> "Preston is a software program that finds, archives and provides access to biodiversity datasets."@en <urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> .
+<urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Activity> <urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> .
+<urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> <http://purl.org/dc/terms/description> "A crawl event that discovers biodiversity archives."@en <urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> .
+<urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> <http://www.w3.org/ns/prov#startedAtTime> "2025-10-15T23:46:40.325Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> <urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> .
+<urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> <http://www.w3.org/ns/prov#wasStartedBy> <https://preston.guoda.bio> <urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> .
+<https://doi.org/10.5281/zenodo.1410543> <http://www.w3.org/ns/prov#usedBy> <urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> <urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> .
+<https://doi.org/10.5281/zenodo.1410543> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/dc/dcmitype/Software> <urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> .
+<https://doi.org/10.5281/zenodo.1410543> <http://purl.org/dc/terms/bibliographicCitation> "Jorrit Poelen, Icaro Alzuru, & Michael Elliott. 2018-2024. Preston: a biodiversity dataset tracker (Version 0.11.1-SNAPSHOT@f549edbe396df0867eb57fda5aff810cf073b2f3) [Software]. Zenodo. https://doi.org/10.5281/zenodo.1410543"@en <urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> .
+<urn:uuid:0659a54f-b713-4f86-a917-5be166a14110> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> <urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> .
+<urn:uuid:0659a54f-b713-4f86-a917-5be166a14110> <http://purl.org/dc/terms/description> "A biodiversity dataset graph archive."@en <urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> .
+<hash://md5/da1a3c2aa8f4926ce17f5b4710768301> <http://www.w3.org/ns/prov#usedBy> <urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> <urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> .
+<hash://md5/8e450e2cac7e68e06fb98b5eb51e84aa> <http://www.w3.org/ns/prov#wasGeneratedBy> <urn:uuid:e2aeb6f2-d787-4a95-a5fd-8db84925693b> <urn:uuid:e2aeb6f2-d787-4a95-a5fd-8db84925693b> .
+<hash://md5/8e450e2cac7e68e06fb98b5eb51e84aa> <http://www.w3.org/ns/prov#qualifiedGeneration> <urn:uuid:e2aeb6f2-d787-4a95-a5fd-8db84925693b> <urn:uuid:e2aeb6f2-d787-4a95-a5fd-8db84925693b> .
+<urn:uuid:e2aeb6f2-d787-4a95-a5fd-8db84925693b> <http://www.w3.org/ns/prov#generatedAtTime> "2025-10-15T23:46:42.791Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> <urn:uuid:e2aeb6f2-d787-4a95-a5fd-8db84925693b> .
+<urn:uuid:e2aeb6f2-d787-4a95-a5fd-8db84925693b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Generation> <urn:uuid:e2aeb6f2-d787-4a95-a5fd-8db84925693b> .
+<urn:uuid:e2aeb6f2-d787-4a95-a5fd-8db84925693b> <http://www.w3.org/ns/prov#wasInformedBy> <urn:uuid:ba7e7d01-6a97-46fd-ba87-8155950cb2a2> <urn:uuid:e2aeb6f2-d787-4a95-a5fd-8db84925693b> .
+<urn:uuid:e2aeb6f2-d787-4a95-a5fd-8db84925693b> <http://www.w3.org/ns/prov#used> <https://figshare.com/ndownloader/files/42150918> <urn:uuid:e2aeb6f2-d787-4a95-a5fd-8db84925693b> .
+<https://figshare.com/ndownloader/files/42150918> <http://purl.org/pav/hasVersion> <hash://md5/8e450e2cac7e68e06fb98b5eb51e84aa> <urn:uuid:e2aeb6f2-d787-4a95-a5fd-8db84925693b> .
