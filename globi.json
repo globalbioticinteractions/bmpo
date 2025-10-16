@@ -33,7 +33,7 @@
         "titles" : "HostGenus",
         "datatype" : "string"
       }, {
-        "name" : "sourceTaxonSpeciesName",
+        "name" : "HostSpecies_SBMz",
         "titles" : "HostSpecies_SBMz",
         "datatype" : "string"
       }, {
@@ -41,7 +41,7 @@
         "titles" : "HostMach_COL_SiBBr",
         "datatype" : "string"
       }, {
-        "name" : "HostReportedName",
+        "name" : "sourceTaxonName",
         "titles" : "HostReportedName",
         "datatype" : "string"
       }, {
@@ -173,11 +173,11 @@
         "titles" : "ParSpecies",
         "datatype" : "string"
       }, {
-        "name" : "ParasiteReportedName",
+        "name" : "targetTaxonName",
         "titles" : "ParasiteReportedName",
         "datatype" : "string"
       }, {
-        "name" : "targetTaxonName",
+        "name" : "ParasiteCurrentName",
         "titles" : "ParasiteCurrentName",
         "datatype" : "string"
       }, {
